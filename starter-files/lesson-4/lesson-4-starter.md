@@ -72,7 +72,7 @@ Abre [CodePen.io](https://codepen.io/editor/Miguel-Jara-the-scripter/pen/01a198f
       <span class="insignia">Gaming</span>
     </div>
 
-    <button class="boton-conectar">Conectar</button>
+    <button type="button" class="boton-conectar">Conectar</button>
   </div>
 </div>
 ```

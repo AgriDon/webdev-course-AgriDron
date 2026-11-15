@@ -31,7 +31,7 @@ A continuación se presenta el código final que transforma una estructura HTML 
       <span class="insignia">Gaming</span>
     </div>
 
-    <button class="boton-conectar">Conectar</button>
+    <button type="button" class="boton-conectar">Conectar</button>
   </div>
 </div>
 ```

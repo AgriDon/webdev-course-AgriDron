@@ -24,14 +24,14 @@ Al cambiar el archivo CSS enlazado en `index.html`, la misma página se ve de tr
 Se incluye una página web personal desarrollada utilizando las etiquetas básicas de HTML.
 
 ### Contenido desarrollado
-- Estructura básica de un documento HTML.
-- Uso de las etiquetas HTML, HEAD y BODY.
-- Definición del título con TITLE.
-- Creación de encabezados con H1 y H2.
-- Creación de párrafos con P.
-- Inserción de imágenes con IMG.
-- Uso de los atributos SRC y ALT.
-- Creación de enlaces con A y HREF.
+- Estructura básica de un documento HTML5 (`<!DOCTYPE html>`).
+- Uso de las etiquetas `<html>`, `<head>` y `<body>`.
+- Definición del título con `<title>`.
+- Creación de encabezados con `<h1>` y `<h2>`.
+- Creación de párrafos con `<p>`.
+- Inserción de imágenes con `<img>`.
+- Uso de los atributos `src` y `alt`.
+- Creación de enlaces con `<a>` y `href`.
 
 ### Resultado esperado
 Una página web personal que contiene una presentación, descripción de pasatiempos, una imagen y un enlace externo.
@@ -44,14 +44,14 @@ Una página web personal que contiene una presentación, descripción de pasatie
 Esta lección contiene un ejercicio resuelto sobre la creación de listas, imágenes y enlaces en HTML.
 
 ### Elementos implementados
-- UL: creación de listas desordenadas.
-- LI: definición de elementos de una lista.
-- IMG: inserción de imágenes.
-- SRC: especificación de la dirección de una imagen.
-- ALT: descripción alternativa de imágenes.
-- WIDTH: modificación del ancho de una imagen.
-- A: creación de enlaces.
-- HREF: especificación de la dirección de un enlace.
+- `<ul>`: creación de listas desordenadas.
+- `<li>`: definición de elementos de una lista.
+- `<img>`: inserción de imágenes.
+- `src`: especificación de la dirección de una imagen.
+- `alt`: descripción alternativa de imágenes.
+- `width`: modificación del ancho de una imagen.
+- `<a>`: creación de enlaces.
+- `href`: especificación de la dirección de un enlace.
 
 ### Resultado esperado
 Una página web que presenta una lista de videojuegos favoritos, una imagen y un enlace externo.

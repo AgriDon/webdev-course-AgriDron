@@ -37,19 +37,19 @@ Crear una primera página web utilizando las etiquetas básicas de HTML.
 
 Desarrolla una página web personal que contenga los siguientes elementos:
 
-1. Un título para la página utilizando TITLE.
-2. Un encabezado principal utilizando H1.
-3. Un párrafo utilizando P para presentarte.
-4. Un encabezado secundario utilizando H2.
+1. Un título para la página utilizando `<title>`.
+2. Un encabezado principal utilizando `<h1>`.
+3. Un párrafo utilizando `<p>` para presentarte.
+4. Un encabezado secundario utilizando `<h2>`.
 5. Un párrafo describiendo tus pasatiempos.
-6. Una imagen utilizando IMG, SRC y ALT.
-7. Un enlace a otra página web utilizando A y HREF.
+6. Una imagen utilizando `<img>`, `src` y `alt`.
+7. Un enlace a otra página web utilizando `<a>` y `href`.
 
 ### Requisitos
-- Utilizar la estructura básica de HTML.
+- Utilizar la estructura básica de HTML (`<!DOCTYPE html>`, `<html>`, `<head>`, `<body>`).
 - Escribir correctamente las etiquetas de apertura y cierre.
-- Utilizar los atributos correspondientes.
-- Guardar el archivo con el nombre index.html.
+- Utilizar los atributos correspondientes en minúsculas.
+- Guardar el archivo con el nombre `index.html`.
 
 ### Resultado esperado
 Una página web personal que muestre tu presentación, tus pasatiempos, una imagen y un enlace externo.
@@ -67,19 +67,19 @@ Desarrolla una página web sobre tus elementos favoritos.
 
 El ejercicio debe incluir:
 
-1. Un título principal utilizando H1.
-2. Un encabezado H2 para tus videojuegos favoritos.
-3. Una lista desordenada utilizando UL.
-4. Al menos tres elementos utilizando LI.
-5. Una imagen utilizando IMG.
-6. Los atributos SRC y ALT para la imagen.
-7. Un enlace externo utilizando A y HREF.
+1. Un título principal utilizando `<h1>`.
+2. Un encabezado `<h2>` para tus videojuegos favoritos.
+3. Una lista desordenada utilizando `<ul>`.
+4. Al menos tres elementos utilizando `<li>`.
+5. Una imagen utilizando `<img>`.
+6. Los atributos `src` y `alt` para la imagen.
+7. Un enlace externo utilizando `<a>` y `href`.
 
 ### Requisitos
-- Utilizar correctamente las etiquetas HTML.
+- Utilizar correctamente las etiquetas HTML en minúsculas.
 - Completar todas las actividades.
 - Mantener una estructura organizada.
-- Guardar el archivo como index.html.
+- Guardar el archivo como `index.html`.
 
 ### Resultado esperado
 Una página web que muestre una lista de videojuegos favoritos, una imagen y un enlace externo.
