@@ -15,7 +15,8 @@ build/
 .DS_Store
 Thumbs.db
 
-# Documentos generados
+# Documentos generados y paquetes de entrega
 *.pdf
 *.docx
+*.zip
 temp_*.html
