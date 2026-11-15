@@ -1,7 +1,7 @@
 # Lección 3: Añadir más elementos HTML (8 minutos)
 
 * **Video:** https://youtu.be/vub2qG4cP8s
-* **Práctica en CodePen:** https://codepen.io/editor/Miguel-Jara-the-scripter/pen/01a1b19a-9e0d-70c2-a71e-e373bdc6c24a
+* **Práctica en CodePen:** https://tinyurl.com/agridron-webdev-3
 * **Público objetivo:** Estudiantes de secundaria (12 a 17 años) sin conocimientos previos de programación.
 * **Herramienta demostrada:** Editor en línea CodePen ([codepen.io](https://codepen.io)) sin descargas ni instalaciones.
 * **Regla de estilo:** Cero mención a nombres propios, integrantes o marcas de equipo. Lenguaje accesible, estructurado y explicaciones visuales paso a paso.
@@ -98,9 +98,27 @@
 ## 📝 Descripción del video (YouTube, no listado)
 
 ```text
-Lección 3: Añadir más elementos HTML
-Aprende a enriquecer tu página web con listas (ul, li), imágenes (img con src y alt) y enlaces interactivos (a con href).
+Lección 3: Añadir más elementos HTML | Listas, imágenes y enlaces
+Amplía lo aprendido en HTML agregando listas desordenadas (<ul> y <li>), imágenes con dimensiones ajustadas (<img>) y enlaces interactivos (<a> con href) para navegar a otros sitios web.
 
-💻 Práctica en CodePen: https://codepen.io/editor/Miguel-Jara-the-scripter/pen/01a1b19a-9e0d-70c2-a71e-e373bdc6c24a
-📂 Repositorio del curso: https://github.com/AgriDon/webdev-course-AgriDron
+⏱️ Marcas de tiempo:
+00:00 Introducción y repaso de la Lección 2
+01:10 Cómo crear listas desordenadas en HTML (<ul> y <li>)
+03:00 Cómo agregar imágenes (<img>, src, alt y width)
+05:00 Cómo crear enlaces externos (<a> y href)
+06:45 Actividad práctica en CodePen y cierre
+
+💻 Práctica en CodePen (plantilla precargada, sin registro):
+https://tinyurl.com/agridron-webdev-3
+
+⏮ Lección anterior (Lección 2 - Introducción a HTML):
+https://youtu.be/Vl414u2bYE4
+
+⏭ Siguiente lección (Lección 4 - Introducción a CSS):
+https://youtu.be/xIDUW_j91-M
+
+📂 Repositorio completo del curso en GitHub:
+https://github.com/AgriDon/webdev-course-AgriDron
+
+#WebDevBeginners #HTML #DesarrolloWeb #AprendeAProgramar
 ```

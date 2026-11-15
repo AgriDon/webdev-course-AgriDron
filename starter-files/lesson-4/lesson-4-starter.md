@@ -51,7 +51,7 @@ selector {
 
 ## Código Inicial (Starter)
 
-Abre [CodePen.io](https://codepen.io/editor/Miguel-Jara-the-scripter/pen/01a198fd-c3e1-79eb-b8a1-015dcb40f0c0) y copia el código correspondiente en cada panel:
+Abre [CodePen.io](https://tinyurl.com/agridron-webdev-4) y copia el código correspondiente en cada panel:
 
 ### Panel HTML
 ```html

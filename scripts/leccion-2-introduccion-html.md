@@ -1,7 +1,7 @@
 # Lección 2: Introducción a HTML (10 minutos)
 
 * **Video:** https://youtu.be/Vl414u2bYE4
-* **Práctica en CodePen:** https://codepen.io/editor/Miguel-Jara-the-scripter/pen/01a1b17b-43bf-70b4-abd1-16316e229606
+* **Práctica en CodePen:** https://tinyurl.com/agridron-webdev-2
 * **Público objetivo:** Estudiantes de secundaria (12 a 17 años) sin conocimientos previos de programación.
 * **Herramienta demostrada:** Editor en línea CodePen ([codepen.io](https://codepen.io)) sin descargas ni instalaciones.
 * **Regla de estilo:** Cero mención a nombres propios, integrantes o marcas de equipo. Lenguaje accesible, estructurado y explicaciones visuales paso a paso.
@@ -105,9 +105,28 @@
 ## Descripción del video (YouTube, no listado)
 
 ```text
-Lección 2: Introducción a HTML
-Aprende las etiquetas fundamentales de HTML: estructura básica, encabezados, párrafos, imágenes y enlaces.
+Lección 2: Introducción a HTML | Aprende a crear tu primera página web
+En esta clase aprenderás qué es HTML, su estructura básica y cómo crear tu primera página web desde cero usando solo tu navegador.
 
-💻 Práctica en CodePen: https://codepen.io/editor/Miguel-Jara-the-scripter/pen/01a1b17b-43bf-70b4-abd1-16316e229606
-📂 Repositorio del curso: https://github.com/AgriDon/webdev-course-AgriDron
+⏱️ Marcas de tiempo:
+00:00 Bienvenida y concepto de HTML
+01:15 Etiquetas de apertura y cierre: <title> vs <h1>
+02:45 Jerarquía de encabezados (<h1> a <h6>)
+04:30 Estructura base (<head>, <body>) y párrafos (<p>)
+06:15 Imágenes (<img> con src y alt) y enlaces (<a> con href)
+08:30 Práctica en vivo: creando nuestra primera página personal
+
+💻 Práctica en CodePen (plantilla precargada, sin registro):
+https://tinyurl.com/agridron-webdev-2
+
+⏮ Lección anterior (Lección 1 - ¿Qué es el desarrollo web?):
+https://youtu.be/Xlk6Rtb2RMw
+
+⏭ Siguiente lección (Lección 3 - Añadir más elementos HTML):
+https://youtu.be/vub2qG4cP8s
+
+📂 Repositorio completo del curso en GitHub:
+https://github.com/AgriDon/webdev-course-AgriDron
+
+#WebDevBeginners #HTML #DesarrolloWeb #AprendeAProgramar
 ```

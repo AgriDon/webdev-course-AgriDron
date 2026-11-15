@@ -1,6 +1,8 @@
 # Guion de Video - Lección 4: Introducción a CSS (Colores, Fuentes y Diseño)
 
-* **Duración planificada / grabada:** 12:00 minutos.
+* **Video:** https://youtu.be/xIDUW_j91-M
+* **Práctica en CodePen:** https://tinyurl.com/agridron-webdev-4
+* **Duración planificada:** 12:00 minutos.
 * **Público objetivo:** Estudiantes de secundaria (12 a 17 años) sin conocimientos previos de programación.
 * **Herramienta demostrada:** Editor en línea CodePen ([codepen.io](https://codepen.io)) sin descargas ni instalaciones.
 * **Regla de estilo:** Cero mención a nombres propios, integrantes o marcas de equipo. Lenguaje accesible, visual y entusiasta, con demostración práctica en vivo y ritmo fluido continuo.
@@ -253,9 +255,29 @@ body {
 ## 📝 Descripción del video (YouTube, no listado)
 
 ```text
-Lección 4: Introducción a CSS
-Aprende los fundamentos de CSS: selectores, propiedades, colores, tipografía, modelo de caja y efectos interactivos (:hover).
+Lección 4: Introducción a CSS (Colores, Fuentes y Diseño)
+Aprende los fundamentos de CSS para transformar una página HTML básica en una tarjeta de perfil visualmente atractiva y moderna: selectores, colores, tipografías, modelo de caja y efectos interactivos con :hover.
 
-💻 Práctica en CodePen: https://codepen.io/editor/Miguel-Jara-the-scripter/pen/01a198fd-c3e1-79eb-b8a1-015dcb40f0c0
-📂 Repositorio del curso: https://github.com/AgriDon/webdev-course-AgriDron
+⏱️ Marcas de tiempo:
+00:00 Introducción: de un documento plano a una experiencia visual
+01:15 El editor CodePen y la anatomía de una regla CSS
+03:00 Selectores esenciales (etiqueta, clase e ID)
+05:15 Tipografía, colores y jerarquía visual
+07:30 Espaciado y Modelo de Caja (padding, margin: 0 auto, border-radius)
+09:30 Botón interactivo y pseudo-clase :hover
+11:00 Errores comunes de principiantes y cierre
+
+💻 Práctica en CodePen (plantilla precargada, sin registro):
+https://tinyurl.com/agridron-webdev-4
+
+⏮ Lección anterior (Lección 3 - Añadir más elementos HTML):
+https://youtu.be/vub2qG4cP8s
+
+⏭ Siguiente lección (Lección 5 - Crear una página web sencilla):
+https://youtu.be/QKbj61IHYXU
+
+📂 Repositorio completo del curso en GitHub:
+https://github.com/AgriDon/webdev-course-AgriDron
+
+#WebDevBeginners #HTML5 #CSS3 #DesarrolloWeb #AprendeAProgramar
 ```

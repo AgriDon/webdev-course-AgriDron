@@ -2,7 +2,7 @@
 
 **Video:** https://youtu.be/Xlk6Rtb2RMw
 
-**Práctica en CodePen:** https://codepen.io/editor/Italo-Damacen/pen/01a1ae4a-b04f-7fad-8584-e02d43dade4a
+**Práctica en CodePen:** https://tinyurl.com/agridron-webdev-1
 
 Objetivo: entender qué es una página web, cómo llega a tu pantalla y qué hacen HTML y CSS. **Toda la lección es teoría y contexto**: no aparece código ni se explican etiquetas (eso empieza en la lección 2).
 
@@ -87,12 +87,29 @@ Objetivo: entender qué es una página web, cómo llega a tu pantalla y qué hac
 ## Descripción del video (YouTube, no listado)
 
 ```text
-Lección 1: ¿Qué es el desarrollo web?
-Descubre de qué están hechas las páginas web: contenido (HTML) + estilo (CSS).
+Lección 1: ¿Qué es el desarrollo web? | Fundamentos de HTML y CSS
+Descubre de qué están hechas las páginas web, cómo llegan a tu navegador y por qué HTML (contenido) y CSS (estilo) son la base de todo sitio web. ¡Todo 100% en línea, sin descargar programas!
 
-💻 Práctica en CodePen: https://codepen.io/editor/Italo-Damacen/pen/01a1ae4a-b04f-7fad-8584-e02d43dade4a
-▶ Siguiente: Lección 2, Introducción a HTML: https://youtu.be/Vl414u2bYE4
-📂 Repositorio del curso: https://github.com/AgriDon/webdev-course-AgriDron
+⏱️ Marcas de tiempo:
+00:00 Introducción: las páginas web están en todas partes
+00:22 ¿Cómo llega una página a tu pantalla? (navegador, URL y servidor)
+00:58 Las tres capas de una página web: HTML, CSS y JavaScript
+01:35 ¿Qué es HTML? (lenguaje de marcado) y un poco de historia
+02:40 ¿Qué es CSS? («hojas de estilo en cascada»)
+03:45 Juntos: Contenido (HTML) + Estilo (CSS)
+04:15 ¿Qué necesitas para empezar? y pausa interactiva «¡Tu turno!»
+04:45 Resumen y lo que viene en la Lección 2
+
+💻 Práctica en CodePen (sin registro ni descargas):
+https://tinyurl.com/agridron-webdev-1
+
+⏭ Siguiente lección (Lección 2 - Introducción a HTML):
+https://youtu.be/Vl414u2bYE4
+
+📂 Repositorio completo del curso en GitHub:
+https://github.com/AgriDon/webdev-course-AgriDron
+
+#WebDevBeginners #HTML #CSS #DesarrolloWeb #AprendeAProgramar
 ```
 
 ## Checklist de grabación

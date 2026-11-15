@@ -1,7 +1,7 @@
 # Lección 6: Consejos y Próximos Pasos (10 minutos)
 
 * **Video:** https://youtu.be/VNTNi3iZ8Sg
-* **Práctica en CodePen:** https://codepen.io/editor/Miguel-Jara-the-scripter/pen/01a1cd1a-e5e4-7bf5-a1ff-8959a8f22d73
+* **Práctica en CodePen:** https://tinyurl.com/agridron-webdev-6
 * **Duración planificada:** 10:00 minutos.
 * **Duración de la versión grabada:** 09:25 minutos.
 * **Público objetivo:** Estudiantes de secundaria de 12 a 17 años que han seguido el curso básico de HTML y CSS.
@@ -119,8 +119,16 @@ Aprende las mejores prácticas para escribir código limpio, descubre cómo enco
 07:15 Próximos pasos: JavaScript, diseño responsivo y proyectos propios
 08:30 Mensaje final y cierre del curso
 
-💻 Práctica en CodePen (Actividad «Encuentra el error»): https://codepen.io/editor/Miguel-Jara-the-scripter/pen/01a1cd1a-e5e4-7bf5-a1ff-8959a8f22d73
-📂 Repositorio con todo el código fuente del curso: https://github.com/AgriDon/webdev-course-AgriDron
+💻 Práctica en CodePen (Actividad «Encuentra el error», sin registro):
+https://tinyurl.com/agridron-webdev-6
+
+⏮ Lección anterior (Lección 5 - Crear una página web sencilla):
+https://youtu.be/QKbj61IHYXU
+
+📂 Repositorio completo del curso en GitHub:
+https://github.com/AgriDon/webdev-course-AgriDron
+
+#WebDevBeginners #HTML5 #CSS3 #DesarrolloWeb #AprendeAProgramar
 ```
 
 ---

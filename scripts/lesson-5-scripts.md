@@ -1,5 +1,8 @@
 # Guion de Video - Lección 5: Crear una página web personal con HTML y CSS
 
+* **Video:** https://youtu.be/QKbj61IHYXU
+* **Práctica inicial en CodePen:** https://tinyurl.com/agridron-webdev-5
+* **Proyecto final en CodePen:** https://tinyurl.com/agridron-webdev-5-final
 * **Duración planificada:** 15:00 minutos.
 * **Duración de la versión grabada y editada:** 19:09 minutos, incluida una introducción de 5 segundos.
 * **Público objetivo:** Estudiantes de secundaria de 12 a 17 años que han seguido las lecciones anteriores de HTML y CSS.
@@ -610,9 +613,22 @@ Marcas de tiempo:
 15:02 Separación de secciones, enlaces y pie de página
 16:39 Resultado final y revisión de errores comunes
 
-💻 Práctica inicial en CodePen: https://codepen.io/editor/Edwin-Nicho/pen/01a1ad56-4676-7325-b518-33e942d3ce57
-✨ Proyecto terminado en CodePen: https://codepen.io/editor/Edwin-Nicho/pen/01a1ac65-806a-72e8-b174-5d5276c0dd72
-📂 Repositorio del curso: https://github.com/AgriDon/webdev-course-AgriDron
+💻 Práctica inicial en CodePen (sin registro):
+https://tinyurl.com/agridron-webdev-5
+
+✨ Proyecto terminado en CodePen:
+https://tinyurl.com/agridron-webdev-5-final
+
+⏮ Lección anterior (Lección 4 - Introducción a CSS):
+https://youtu.be/xIDUW_j91-M
+
+⏭ Siguiente lección (Lección 6 - Consejos y Próximos Pasos):
+https://youtu.be/VNTNi3iZ8Sg
+
+📂 Repositorio completo del curso en GitHub:
+https://github.com/AgriDon/webdev-course-AgriDron
+
+#WebDevBeginners #HTML5 #CSS3 #DesarrolloWeb #AprendeAProgramar
 ```
 
 ---
