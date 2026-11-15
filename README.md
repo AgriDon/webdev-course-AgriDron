@@ -51,6 +51,7 @@ Ruta progresiva de 60 minutos diseñada para estudiantes de 12 a 17 años sin ex
 
 ## Recursos Adicionales
 - **Código Fuente Completo**: https://github.com/AgriDon/webdev-course-AgriDron
+- **Estructura del Repositorio (sin descargas; abre cada enlace en tu navegador)**: `/starter-files` (plantillas iniciales), `/completed-examples` (soluciones de referencia) y `/scripts` (guiones de las 6 lecciones).
 - **Todas las Actividades Prácticas**:
 
 | Lección # | Actividad | Empezar a Programar |
@@ -73,13 +74,13 @@ Universidad Peruana de Ciencias Aplicadas
 Carrera de Ingeniería de Software  
 Período 202620  
 1ASI0730 Aplicaciones Web  
-NRC [8137]  
+NRC 8137  
 **Nombre del equipo**: AgriDron  
-**Líder del equipo**: [Miguel Angel Jara Espinoza]  
+**Líder del equipo**: Miguel Angel Jara Espinoza  
 **Integrantes del equipo**:  
-- [Integrante 1 - Italo Damacen]  
-- [Integrante 2 - Alejandro Choquehuanca]  
-- [Integrante 3 - Alexander Daniel Vásquez]  
-- [Integrante 4 - Miguel Angel Jara Espinoza]  
-- [Integrante 5 - Edwin Noe Nicho Huillcañahui]  
-**Fecha de entrega**: [15/11/2026]
+- Italo Damacen  
+- Alejandro Samir Choquehuanca Vasquez  
+- Alexander Daniel Vásquez  
+- Miguel Angel Jara Espinoza  
+- Edwin Noe Nicho Huillcañahui  
+**Fecha de entrega**: 15 de noviembre de 2026
