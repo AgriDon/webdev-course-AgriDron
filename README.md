@@ -10,40 +10,41 @@ Este curso de 1 hora introduce a estudiantes de secundaria a la creación de sit
 - **📂 Repositorio de código fuente**: https://github.com/AgriDon/webdev-course-AgriDron
 
 ## Secuencia de la lección
+Ruta progresiva de 60 minutos diseñada para estudiantes de 12 a 17 años sin experiencia previa, donde cada módulo se apoya en el anterior para pasar del concepto teórico a una página web completa.
 
 ### Lección 1: ¿Qué es el desarrollo web? (5 minutos)
-- **Descripción**: Aprende de qué están hechos los sitios web y por qué HTML y CSS son los componentes básicos.
+- **Descripción**: Punto de partida conceptual: aprende cómo llegan las páginas a tu navegador y por qué HTML (contenido) y CSS (estilo) son los componentes básicos de la web.
 - **Enlace**: https://youtu.be/Xlk6Rtb2RMw
 - **Consejos clave**: Sitios web = Contenido (HTML) + Estilo (CSS).
 - **Empieza a programar**: https://tinyurl.com/agridron-webdev-1 👈 **¡No necesitas registrarte!**
 
 ### Lección 2: Introducción a HTML (10 minutos)
-- **Descripción**: Explora las etiquetas HTML básicas y crea tu primera página.
+- **Descripción**: A partir de la base conceptual de la Lección 1, explora las etiquetas fundamentales de HTML y construye la estructura de tu primera página web.
 - **Enlace**: https://youtu.be/Vl414u2bYE4
 - **Consejos clave**: Usa `<html>`, `<head>`, `<body>`, `<h1>`, `<p>`.
 - **Práctica**: https://tinyurl.com/agridron-webdev-2 👈 **¡No necesitas registrarte!**
 
 ### Lección 3: Añadir más elementos HTML (8 minutos)
-- **Descripción**: Agrega listas, imágenes y enlaces para que tu página sea interactiva.
+- **Descripción**: Amplía la estructura básica de la Lección 2 agregando listas organizadas, imágenes accesibles y enlaces para que tu página sea interactiva.
 - **Enlace**: https://youtu.be/vub2qG4cP8s
 - **Consejos clave**: Usa las etiquetas `<ul>`, `<img>`, `<a>`.
 - **Práctica**: https://tinyurl.com/agridron-webdev-3 👈 **¡Comienza al instante!**
 
 ### Lección 4: Introducción a CSS (12 minutos)
-- **Descripción**: Aprende los fundamentos de CSS para transformar una página plana en una tarjeta visualmente atractiva con colores, tipografías modernas, modelo de caja y efectos interactivos.
+- **Descripción**: Toma los elementos HTML de las Lecciones 2 y 3 y transfórmalos con CSS en una tarjeta visualmente atractiva con colores, tipografías modernas, modelo de caja y efectos interactivos.
 - **Enlace**: https://youtu.be/xIDUW_j91-M
 - **Consejos clave**: Anatomía `selector { propiedad: valor; }`; selectores de etiqueta y clase; centrado con `margin: 0 auto`; espaciado con `padding`; interacción con `.boton-conectar:hover`.
 - **Práctica**: https://tinyurl.com/agridron-webdev-4 👈 **¡No es necesario registrarse!**
 
 ### Lección 5: Crear una página web sencilla (15 minutos)
-- **Descripción**: Combinar HTML y CSS para crear una página de perfil personal.
+- **Descripción**: Proyecto integrador: combina todo lo aprendido en HTML (Lecciones 2 y 3) y CSS (Lección 4) para construir paso a paso una página de perfil personal completa.
 - **Enlace**: https://youtu.be/QKbj61IHYXU
 - **Consejos clave**: Aplicar estilos y depurar errores.
 - **Proyecto Final**: https://tinyurl.com/agridron-webdev-5-final 👈 **¡Guarda y comparte!**
 - **Práctica**: https://tinyurl.com/agridron-webdev-5
 
 ### Lección 6: Consejos y Próximos Pasos (10 minutos)
-- **Descripción**: Mejores prácticas de código limpio, depuración de errores comunes en HTML y CSS, uso de herramientas profesionales del navegador (DevTools) y próximos pasos en tu formación web.
+- **Descripción**: Consolida el proyecto de la Lección 5 con buenas prácticas de código limpio, depuración de errores comunes en HTML y CSS, uso de herramientas del navegador (DevTools) y próximos pasos.
 - **Enlace**: https://youtu.be/VNTNi3iZ8Sg
 - **Consejos clave**: Sangría ordenada, etiquetas cerradas, clases con punto en CSS, inspección con F12 y consulta en MDN Web Docs.
 - **Práctica**: https://tinyurl.com/agridron-webdev-6 👈 **¡Acepta el reto!**

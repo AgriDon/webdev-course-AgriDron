@@ -579,7 +579,7 @@ tarjeta {
 
 > “Por último, revisamos las llaves. Estas delimitan las propiedades de cada regla. Si las quitamos, el navegador puede dejar de interpretar los estilos como esperamos.
 >
-> Restauramos las llaves y comprobamos que el perfil vuelva a verse correctamente. Eso sería todo por la lección número cinco. ¡Hasta la próxima!”
+> Restauramos las llaves y comprobamos que el perfil vuelva a verse correctamente. ¡Felicidades por construir tu página de perfil completa! En la sexta y última lección aprenderemos más consejos de código limpio, cómo usar las herramientas del navegador y cuáles son tus próximos pasos en el desarrollo web. ¡Hasta la próxima!”
 
 ---
 
